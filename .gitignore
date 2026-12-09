@@ -1,0 +1,23 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Per-run outputs
+out/
+
+# Model weights (hf download --local-dir models/...)
+models/
+
+# Editor and tool caches
+.zed/
+.ruff_cache/
+
+# macOS Finder metadata
+.DS_Store

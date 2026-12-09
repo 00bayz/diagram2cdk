@@ -1,0 +1,12 @@
+*.js
+*.d.ts
+node_modules
+
+# CDK asset staging directory
+.cdk.staging
+cdk.out
+
+# gts (Google TypeScript style) configuration is source, not build output
+!eslint.config.js
+!eslint.ignores.js
+!.prettierrc.js

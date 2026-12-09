@@ -1,0 +1,38 @@
+[project]
+name = "diagram2cdk"
+version = "0.2.0"
+description = "Generate a TypeScript AWS CDK project from an AWS architecture diagram image, with a code model writing the CDK"
+requires-python = ">=3.12"
+dependencies = [
+    "diagrams>=0.25.1",
+    "gradio>=6.33.0",
+    "mlx-lm>=0.32.2",
+    "mlx-vlm>=0.8.3",
+    "numpy>=2.5.5",
+    "openai>=3.65.0",
+    "opencv-python>=5.1.0.95",
+    "pydantic>=2.14.4",
+]
+
+[project.scripts]
+diagram2cdk-app = "diagram2cdk.app:main"
+
+[build-system]
+requires = ["uv_build>=0.13,<0.14"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = ["pylint>=4.1.5"]
+
+[tool.basedpyright]
+venvPath = "."
+venv = ".venv"
+typeCheckingMode = "standard"
+exclude = ["**/node_modules", "**/__pycache__", "**/.*", "models"]
+
+[tool.ruff]
+line-length = 80
+extend-exclude = ["models"]
+
+[tool.ruff.lint]
+extend-select = ["ISC"]

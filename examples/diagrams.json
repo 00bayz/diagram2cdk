@@ -1,0 +1,46 @@
+[
+  {
+    "file": "01_online_store.png",
+    "name": "Online store: product catalog"
+  },
+  {
+    "file": "02_signup_queue.png",
+    "name": "Account sign-up queue"
+  },
+  {
+    "file": "03_payment_processing.png",
+    "name": "Payment processing"
+  },
+  {
+    "file": "04_photo_gallery.png",
+    "name": "Photo gallery with sign-in"
+  },
+  {
+    "file": "05_library.png",
+    "name": "Library: search, borrow, reminders"
+  },
+  {
+    "file": "06_checkout_design_errors.png",
+    "name": "Checkout with design errors"
+  },
+  {
+    "file": "07_chatbot_5_services.png",
+    "name": "AI chatbot (RAG): 5 services"
+  },
+  {
+    "file": "08_chatbot_9_services.png",
+    "name": "AI chatbot (RAG): 9 services"
+  },
+  {
+    "file": "09_chatbot_13_services.png",
+    "name": "AI chatbot (RAG): 13 services"
+  },
+  {
+    "file": "10_chatbot_17_services.png",
+    "name": "AI chatbot (RAG): 17 services"
+  },
+  {
+    "file": "11_chatbot_25_services.png",
+    "name": "AI chatbot (RAG): 25 services"
+  }
+]
